@@ -19,14 +19,39 @@ body {
 
 }
 
+/* cener text */
+.text-center {
+    text-align: center;
+}
+
 /* shared items- */
 nav .r-color {
     color: #FD6E0A;
 
 }
 
-header{
-    background-image: url('images/developer.png') , url(images/header_bg.png);
+/* shared about  */
+.secondery-bg {
+    background-color: bisque;
+
+}
+
+.about-title {
+    font-size: 50px;
+    font-weight: bold;
+    color: #181818;
+}
+
+.about-discription {
+    font-size: 15px;
+    color: #757575;
+
+}
+
+
+
+header {
+    background-image: url('images/developer.png'), url(images/header_bg.png);
     background-repeat: no-repeat;
     background-position: top left, bottom right;
 }
@@ -90,4 +115,39 @@ nav ul {
 .banner-profile-pic {
     width: 450px;
 
+}
+
+main {
+    max-width: 1140px;
+    margin: 0 auto;
+    margin-top: 130px;
+}
+
+.about {
+    border-radius: 10px;
+    padding: 120px 130px;
+    text-align: center;
+    
+}
+
+.about-items {
+    display: flex;
+    justify-content: space-around;
+}
+
+.item-discription {
+    font-weight: 700;
+}
+
+
+/* what i do section  */
+.skills-conteinar {
+    display: flex;
+    gap: 24px;
+}
+
+skill {
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
 }
